@@ -1,0 +1,5 @@
+$jsonData = file_get_contents("users.json");
+$users = json_decode($jsonData, true);
+if (!is_array($users)) {
+    $users = [];
+}
